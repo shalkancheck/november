@@ -1,0 +1,13 @@
+# Java
+target/
+*.class
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# IDE
+.idea/
+*.xml
